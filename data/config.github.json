@@ -319,7 +319,7 @@
     "imap_enabled": false,
     "imap_server": "imap.qq.com",
     "imap_port": 993,
-    "email_address": "1352412187@qq.com",
+    "email_address": "zr1352412187@qq.com",
     "password_env": "EMAIL_PASSWORD",
     "sender_name": "Horizon Daily"
   },
